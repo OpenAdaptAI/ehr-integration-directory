@@ -220,7 +220,7 @@ export default function NoWriteApiPage() {
           <p className="font-mono text-[10px] uppercase tracking-[0.12em] text-slate-500">Disclosure</p>
           <h2 id="disclosure-heading" className="mt-2 text-xl font-semibold text-[#10233f]">About OpenAdapt</h2>
           <p className="mt-3 max-w-3xl text-sm leading-6 text-slate-600">
-            OpenAdapt publishes this directory and sells software for the fourth option above. A person shows the task once while OpenAdapt records it. OpenAdapt turns that recording into an automation that enters the data through the same screens. It reports a case as done and checked only after it reads the saved record back through a second route. Without one, a person confirms the record.
+            OpenAdapt publishes this directory and sells software for the fourth option above. A person shows OpenAdapt the task while it records. OpenAdapt turns that recording into an automation that enters the data through the same screens. It reports a case as done and checked only after it reads the saved record back through a second route. Without one, a person confirms the record.
           </p>
           <p className="mt-3 max-w-3xl text-sm leading-6 text-slate-600">
             OpenAdapt has no partnership with any vendor listed here, and a profile in this directory doesn&apos;t mean OpenAdapt has run on that EMR. Before an automation goes live on a clinic&apos;s EMR, it gets a readiness test on that clinic&apos;s setup with the clinic&apos;s own cases.
